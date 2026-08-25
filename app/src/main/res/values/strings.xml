@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_title">This is the title</string>
+    <string name="app_second_title">This is the second title.</string>
+    <string name="text_welcome">Welcome to our app.</string>
+    <string name="text_semester">Welcome to CSIT 8th semester</string>
+    <string name="email_address">Email Address</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="app_name">signup</string>
+    <string name="welcome">Create Your Account</string>
+    <string name="join">Join the app to have fun.</string>
+    <string name="name" >Full Name</string>
+    <string name="email">Email Address</string>
+    <string name="nid">Nid(xxx-xxx-xxxx)</string>
+    <string name="contact">Number</string>
+    <string name="password">Password</string>
+    <string name="confirm">Confirm Password</string>
+    <string name="term">I agree to the Terms of Services and Privacy Policy</string>
+    <string name="signup">Signup</string>
+    <string name="female">Female</string>
+    <string name="others">Others</string>
+    <string name="signupDescription">Welcome back! Please enter your details.</string>
+    <string name="dontHaveAnAccount">Dont have an account?</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="login_text">Login to Portal</string>
+    <string name="login_btn">Login</string>
+
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+
+    </resources>
